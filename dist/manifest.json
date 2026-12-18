@@ -1,0 +1,45 @@
+{
+  "skill_name": "flow-help",
+  "display_name": "FLO.W 使用助手",
+  "version": "0.0.4",
+  "updated_at": "2026-12-18T14:47:53+08:00",
+  "summary": "统一推荐模型与 WorkBuddy 5.13.2 路径，接入官方 Notion 迁移助手指引，精简排错手册表述",
+  "site_commit": "a001834f",
+  "content_hash": "3b56c26c59e12358",
+  "counts": {
+    "docs": 50,
+    "blog": 25,
+    "total_anchors": 723,
+    "core_updates": 111,
+    "feishu_topics": 60
+  },
+  "drift_anchors": {
+    "core_version_reviewed": "1.0.41",
+    "obsidian_version_reviewed": "1.15.1",
+    "sync_recommendations_sha256": "1d702d378350a608"
+  },
+  "update_source": {
+    "provider": "github",
+    "repo": "eryidebiji/flow-help-skill",
+    "branch": "main",
+    "cdn_base": "",
+    "manifest_url": "https://github.com/eryidebiji/flow-help-skill/releases/latest/download/manifest.json",
+    "manifest_urls": [
+      "https://github.com/eryidebiji/flow-help-skill/releases/latest/download/manifest.json",
+      "https://raw.githubusercontent.com/eryidebiji/flow-help-skill/main/dist/manifest.json"
+    ],
+    "release_zip_url": "https://github.com/eryidebiji/flow-help-skill/releases/latest/download/flow-help.zip",
+    "release_zip_urls": [
+      "https://github.com/eryidebiji/flow-help-skill/releases/latest/download/flow-help.zip"
+    ],
+    "remote_enabled": true
+  },
+  "feedback_source": {
+    "github_repo": "eryidebiji/flow-core-issues",
+    "github_issues_enabled": true,
+    "feishu_form_url": "https://h9ttbgjzk5.feishu.cn/share/base/shrcnx9sXobgFGGfV3eGS4iztFg",
+    "fallback_note": "有 GitHub 账号优先走 flow-core-issues 查重提交，无 GitHub 账号走飞书反馈表单，不主动引导发邮件提需求。"
+  },
+  "zip_sha256": "b6b7ec62454c2b0099ddc7cad08d6588d96022c0f1671c189cee19d1c6c3e00d",
+  "zip_bytes": 468739
+}
