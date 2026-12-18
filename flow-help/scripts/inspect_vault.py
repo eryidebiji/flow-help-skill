@@ -674,7 +674,7 @@ def inspect_vault(vault_path: pathlib.Path, target_file: str | None = None) -> d
         fv_list = fv if isinstance(fv, list) else ([fv] if fv else [])
         if "Info" not in fv_list:
             info_readme_issue = True
-            alerts.append("【已知打包遗留】检测到 `信息/README.md` 且缺少 `FLO.W: Info` 属性，会导致 0 剪藏时也显示「1 条未设置」，删掉或移出该文件即可。")
+            alerts.append("【已知旧版打包遗留】检测到 `信息/README.md` 且缺少 `FLO.W: Info` 属性，在旧版 Core 中会导致 0 剪藏显示「1 条未设置」；FLO.W Core 1.0.41 已修复该问题，优先更新至 1.0.41+，旧版暂无法更新时再删掉或移出该文件。")
 
     agents_md = root / "工具" / "插件" / "AI" / "AGENTS.md"
     periodic_tpl_dir = root / "工具" / "插件" / "FLO.W Core" / "模板" / "周期笔记模板"

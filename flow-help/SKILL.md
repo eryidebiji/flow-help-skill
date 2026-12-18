@@ -4,7 +4,7 @@ slug: flow-help
 displayName: FLO.W 使用助手
 display_name: FLO.W 使用助手
 display_name_en: FLO.W Help Assistant
-version: 0.0.4
+version: 0.0.5
 summary: FLO.W Obsidian 官方使用与排错助手，内置手册、博客、同步筛选、只读体检，库内操作自动衔接 10 个内置 Skill。
 description: FLO.W Obsidian 与 FLO.W Core 笔记库官方使用助手。仅在用户主动调用 /flow-help，或提问中明确提及「FLO.W」「FLO.W Obsidian」「FLO.W Core」「FLO.W 使用助手」时触发；严禁仅凭日历、同步、剪藏、倒数、模板、插件或普通 Obsidian 用法等模糊词自动唤醒，也严禁用于写邮件、周报润色、纯 Markdown/LaTeX、办公软件或编程开发等无关问题。
 description_zh: FLO.W Obsidian 极简引导搭档，主动调用唤醒，内置检索、只读体检、同步筛选、双通道反馈，库内操作默认衔接 10 个内置 Skill。回答准确度随模型波动，禁改插件本体，推荐 Opus 5.5、Astra 6.3（国内或开源模型建议 DeepSeek-V4.1-Flash 或 DeepSeek-V4-Pro）。

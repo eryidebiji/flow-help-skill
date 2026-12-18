@@ -2,7 +2,7 @@
 
 > 整理自常见使用与排错场景的 **26 道高频问题**。
 > **硬标准**：每条预设短答严格控制在 **≤120 字**（1 句结论 + 1 步最小动作 + 1 句验收钩子），绝不一次性抛长说明书；口径对齐 **FLO.W Core `1.0.41`** 与 **Obsidian `1.15.1`（最低 `1.14.4+`）**。
-> **配图槽位约定**：标为 `待补` 时仅作未来挂接占位；当对应 `assets/faq/<filename>` 文件落盘且当前通道支持图片输出时，优先直出预制图、不现场手画 Mermaid。
+> **配图槽位约定**：标为 `待补` 时仅作未来挂接占位；当对应 `assets/faq/<filename>` 文件就位且当前通道支持图片输出时，优先直出预制图、不现场手画 Mermaid。
 
 ---
 
@@ -37,7 +37,7 @@
 - **常见问法**：更新后报表里未完成待办没了 / 未读（待读）剪藏空的 / 0 剪藏显示 1 未设置 / 报表提示绑定视图已丢失
 - **先刹车追问**：你是遇到哪一个？① 找不到未完成待办 ② 未读剪藏为空或提示 1 条未设置 ③ 报表提示视图已丢失
 - **预设短答（行动页入口）**：`1.0.38` 起未完成待办挪到了**最左侧图标栏的「行动」按钮**，集中看今日行动、未来规划与未读剪藏（只显示 `Status = Todo` 的剪藏）。最左侧栏看到「行动」图标了吗？（整个左侧栏消失去「设置 → 界面 → 显示功能区」）
-- **预设短答（0 剪藏 1 未设置）**：这是出厂遗留的 `信息/README.md` 缺少 `FLO.W: Info` 属性导致的，点恢复默认没用。打开左侧「信息」文件夹，把里面的 `README.md` 删掉或移出去，数字立刻归零。你看看「信息」里是不是有这个文件？
+- **预设短答（0 剪藏 1 未设置）**：这是旧版出厂 `信息/README.md` 缺 `FLO.W: Info` 属性导致的，**`1.0.41` 已修复**，优先更新插件到 `1.0.41+`（暂无法更新再删该文件）。你目前插件是哪个版本？
 - **预设短答（报表视图已丢失）**：通常是改了主页总览表格（Base）里的视图名字导致脱钩。打开电脑端「FLO.W Core 设置 → 报表」，把报错那一项重新绑定回现有的目标视图就能恢复。你在报表设置里看到重绑入口了吗？
 - **配图槽位**：`assets/faq/p0-04-action-sidebar.png`（A 类实机标框 · 待补）
 - **参考**：视图丢失 `https://21obsidian.com/docs/faq#report-view-missing`（行动页暂以内置机制为准）｜ 飞书 `omt_186628a4de0f1a5c`、`omt_187f2c1ed54fda4c`
@@ -52,9 +52,9 @@
 ### P0-06｜为什么没有二级领域 / 领域 4 个关联页缺失修复 / 专题笔记 MOC
 - **常见问法**：能不能建二级子领域 / 平铺资料多怎么归类 / 领域 4 个关联文件删少了怎么恢复 / 项目改领域没反应
 - **先刹车追问**：你是想归拢同主题的多层资料，还是领域的 4 个关联页少了？
-- **预设短答**：FLO.W 刻意只留一级领域（须点「创建领域」建在根目录）。多层归类改用**主项目 + 子项目**或建**专题笔记**内嵌关联表；若领域 4 个关联页少了，去电脑端「FLO.W Core 设置 → 领域管理」点「修复」。你想先归类哪类资料？
+- **预设短答**：FLO.W 刻意只留一级领域（须点「创建领域」建在根目录）。多层归类改用**主项目 + 子项目**或建**专题笔记**内嵌关联表；若领域 4 个关联页少了，去电脑端「FLO.W Core 设置 → 自动路由 → 领域 → 点击右侧『修复』→ 点击『更新』」。你想先归类哪类资料？
 - **配图槽位**：`assets/faq/p0-06-area-moc-hierarchy.png`（B 类极简概念图 · 待补）
-- **参考**：专题笔记 `https://21obsidian.com/docs/create-topic-note` ｜ 设计理念 `https://21obsidian.com/blog/flow-obsidian-devlog-03#order-in-finite-space` ｜ 视频 `https://www.bilibili.com/video/BV13DymzSEHK` ｜ 飞书 `omt_19d2f795548e5c95`
+- **参考**：领域修复 `https://21obsidian.com/docs/faq#area-linked-pages-repair` ｜ 结构修复 `https://21obsidian.com/docs/area-structure#repair` ｜ 专题笔记 `https://21obsidian.com/docs/create-topic-note` ｜ 设计理念 `https://21obsidian.com/blog/flow-obsidian-devlog-03#order-in-finite-space` ｜ 视频 `https://www.bilibili.com/video/BV13DymzSEHK` ｜ 飞书 `omt_19d2f795548e5c95`
 
 ### P0-07｜网页/公众号剪藏存本地图、微信拦截与附件/非 MD 管理
 - **常见问法**：公众号剪藏报环境异常或图片断网看不了 / PDF 和 Excel 附件放哪 / 双链 `[[` 搜不到 Excel / Canvas 进 Inbox
@@ -69,7 +69,7 @@
 - **先刹车追问**：直答
 - **预设短答**：分类选错随时能改：原样收的外部素材放 `Info`，自己消化整理的参考才是 `Ref`；只有 `Note` 计入报表「经验沉淀」。任务和项目只是容器大小不同，先凭直觉建，以后改顶部 `FLO.W` 属性随时互转。这条是外部原文还是自己写的？
 - **配图槽位**：`assets/faq/p0-08-note-types-matrix.png`（B 类极简概念图 · 待补）
-- **参考**：选类 `https://21obsidian.com/docs/note-management#when-in-doubt` ｜ 任务/项目 `https://21obsidian.com/docs/task-or-project` ｜ 成果 `https://21obsidian.com/docs/outcome-management` ｜ 6 类笔记视频（06:29）`https://www.bilibili.com/video/BV13DymzSEHK` ｜ 飞书 `omt_187d7a46c4169c98`
+- **参考**：选类 `https://21obsidian.com/docs/note-management#when-in-doubt` ｜ 孤岛笔记 `https://21obsidian.com/docs/note-management#orphan-notes` ｜ 任务/项目 `https://21obsidian.com/docs/task-or-project` ｜ 成果 `https://21obsidian.com/docs/outcome-management` ｜ 6 类笔记视频（06:29）`https://www.bilibili.com/video/BV13DymzSEHK` ｜ 飞书 `omt_187d7a46c4169c98`
 
 ### P0-09｜哪些能改哪些不能改（中文改名红线、改状态跳回、自定义模板）
 - **常见问法**：Todo/Doing/Done/Log 能改中文吗 / 改状态跳回或卡 5 秒 / 手建模板没反应 / 改路由字段怎么没改文件夹和 Base
@@ -78,14 +78,14 @@
 - **预设短答（改状态跳回）**：改状态时**不要先点叉号 `×` 删空再填**，删空瞬间会被自动路由弹回原值。直接点击属性栏空白处，从下拉选项点选新状态覆盖就能秒切。你试一下这样切还会弹回吗？
 - **预设短答（自定义模板失效）**：自定义模板必须通过右侧面板的模板按钮新建，不能自己在文件夹里手建空 `.md`——手建文件缺少系统内置 `FLO.W` 属性会导致插入没反应。你刚才是在面板里建的，还是手动新建的文件？
 - **配图槽位**：`assets/faq/p0-09-customization-redlines.png`（B 类极简概念图 · 待补）
-- **参考**：红线 `https://21obsidian.com/docs/customization-boundaries#auto-routing` ｜ 添加路由 `https://21obsidian.com/docs/auto-routing#add-route` ｜ 视频 `https://www.bilibili.com/video/BV1TKWR6cEfe` ｜ 飞书 `omt_187efc3afbcfdb43`、`omt_19dffc81fbcf9a47`
+- **参考**：改名红线 `https://21obsidian.com/docs/faq#rename-status-note-types` ｜ 修改边界 `https://21obsidian.com/docs/customization-boundaries#auto-routing` ｜ 添加路由 `https://21obsidian.com/docs/auto-routing#add-route` ｜ 视频 `https://www.bilibili.com/video/BV1TKWR6cEfe` ｜ 飞书 `omt_187efc3afbcfdb43`、`omt_19dffc81fbcf9a47`
 
 ### P0-10｜插件冲突排查、界面缩放、三文件救急与标准诊断报障
 - **常见问法**：界面变窄/点按钮没反应/找不到视图 / 报表字太小 / Core 损坏怎么救 / 怎么发诊断编号
 - **先刹车追问**：除了 FLO.W 自带的两个插件，你还装了其他第三方插件或主题吗？
 - **预设短答**：先切回默认主题、暂关其他第三方插件（重点查 `Open Tab Settings`、`Nutstore Sync`、`Icon Folder`），字小按 `Cmd/Ctrl++`。仍异常搜「FLO.W 记录复现」发编号进群。关插件后还报吗？
 - **配图槽位**：`assets/faq/p0-10-diagnostics-flow.png`（A 类实机标框 · 待补）
-- **参考**：冲突排查 `https://21obsidian.com/docs/plugin-compatibility#troubleshoot` ｜ 发诊断 `https://21obsidian.com/docs/faq#send-diagnostics` ｜ 飞书 `omt_19b7c8f8b08f1a51`
+- **参考**：加载失败勿卸载 `https://21obsidian.com/docs/faq#plugin-load-failed` ｜ 冲突排查 `https://21obsidian.com/docs/plugin-compatibility#troubleshoot` ｜ 发诊断 `https://21obsidian.com/docs/faq#send-diagnostics` ｜ 飞书 `omt_19b7c8f8b08f1a51`
 
 ### P0-11｜笔记库存放禁区（U 盘 exFAT / NAS SMB / Win+iCloud）与 Windows 启动慢
 - **常见问法**：库放 U 盘写速记报 `EISDIR` / 挂 NAS SMB 报 `ENOTSUP` / Win 放 iCloud 不移动 / Windows 打开很慢
@@ -93,7 +93,7 @@
 - **预设短答（存放禁区）**：笔记库**绝不能**放 exFAT U 盘、NAS 的 SMB 挂载盘或 Windows 的 iCloud 目录，会导致路由与原子写入报 `EISDIR`/`ENOTSUP`。请整库迁回本机硬盘（Win 用 NTFS），再配同步跨设备。迁回本机后正常了吗？
 - **预设短答（Win 启动慢）**：先测 10 秒：别重启电脑，彻底关闭 Obsidian 再重开一次。若第二次明显变快，就是 Windows Defender 开机冷扫描拖慢的，把整个笔记库目录加进 Defender 排除项即可提速。重开第二次变快了吗？
 - **配图槽位**：`assets/faq/p0-11-vault-storage-rules.png`（B 类极简概念图 · 待补）
-- **参考**：存放位置 `https://21obsidian.com/docs/vault-location` ｜ Win 启动慢 `https://21obsidian.com/docs/faq#windows-slow-startup` ｜ 飞书 `omt_19aea510cf0f1a5f`、`omt_1983943eab0f1bbf`
+- **参考**：存储禁区 `https://21obsidian.com/docs/faq#vault-storage-location` ｜ 存放位置 `https://21obsidian.com/docs/vault-location` ｜ Win 启动慢 `https://21obsidian.com/docs/faq#windows-slow-startup` ｜ 飞书 `omt_19aea510cf0f1a5f`、`omt_1983943eab0f1bbf`
 
 ---
 
@@ -109,7 +109,7 @@
 - **先刹车追问**：FLO.W 不自带 AI 订阅，你准备用哪款 AI？① 外部 AI（WorkBuddy / Claude Code） ② 插件（Claudian） ③ 还没选
 - **预设短答**：防 AI 乱改库只有最关键一步：动手前**先让它读你库里的 `工具/插件/AI/AGENTS.md`**（自带 10 个操作规范），操作时保持 Obsidian 开着触发自动路由。你现在已经在用哪款 AI 了？
 - **配图槽位**：`assets/faq/p1-02-ai-agents-flow.png`（B 类极简概念图 · 待补）
-- **参考（AI 问题状态 1/2 均必附）**：`https://21obsidian.com/docs/ai-assist` ｜ 读规则 `https://21obsidian.com/docs/ai-assist#read-skills` ｜ 飞书 `omt_199beca8908e1a5e`
+- **参考（AI 问题状态 1/2 均必附）**：`https://21obsidian.com/docs/ai-assist` ｜ WorkBuddy `https://21obsidian.com/docs/ai-workbuddy` ｜ Claudian `https://21obsidian.com/docs/ai-claudian` ｜ Codex `https://21obsidian.com/docs/ai-codex` ｜ 库内 10 个 Skill `https://21obsidian.com/docs/ai-vault-skills` ｜ 飞书 `omt_199beca8908e1a5e`
 
 ### P1-03｜已购未激活 / 仅发邮箱求开通 / 忘记密码 / 怎么加群
 - **先刹车追问**（注意：若用户直接发来邮箱如「`xxx@qq.com` 注册好了」，**跳过此 3 选项追问**，直接给「小店刚买/只发邮箱」短答！）：你卡在哪件事？① 小店刚买要开通 ② 官网已购未激活/忘密码 ③ 想加交流群
@@ -123,9 +123,9 @@
 - **先刹车追问**：你主要想办哪件事？① 领老用户优惠 ② 看两版核心区别 ③ 把 Notion 搬过来
 - **预设短答（优惠）**：买过 Notion 版直接看 `https://21obsidian.com/pricing#old-user-help` 领优惠；若已原价买完，联系原购买渠道店铺客服退差价即可。你是之前在官网买的还是在少数派/小店买的？
 - **预设短答（两版区别）**：两版方法论一致但载体不同：Notion 版偏云端免配同步、适合轻协作；Obsidian 版纯本地离线快、强 AI 读写、买断制，只需自选一种多端同步。你平时更看重云端协作还是本地和 AI 协作？
-- **预设短答（搬家）**：官方已提供只读迁移工具 **FLO.W Notion 迁移助手**（`flow-notion-to-obsidian`，SkillHub 或 GitHub 获取），只读不改原库，建议先用全新空白备用库试搬；也可先双库并行熟悉再迁。准备试搬吗？
+- **预设短答（搬家）**：**仅适用于曾购买 FLO.W Notion 模板的用户**（不适用普通 Notion 页面）：官方已出纯只读工具 **FLO.W Notion 迁移助手**，用全新空白库试搬、原库不动；非模板用户建议先双库并行。你是 FLO.W Notion 用户吗？
 - **配图槽位**：无图（C 类文本流）
-- **参考**：迁移助手 `https://github.com/eryidebiji/flow-notion-to-obsidian-skill` ｜ Notion 转 Obsidian `https://21obsidian.com/notion-to-obsidian` ｜ 两版对比 `https://21obsidian.com/blog/notion-vs-obsidian` ｜ 老用户优惠 `https://21obsidian.com/pricing#old-user-help` ｜ 飞书 `omt_186c965f89cfdb40`
+- **参考**：迁移教程 `https://21obsidian.com/docs/ai-notion-migration` ｜ 迁移 FAQ `https://21obsidian.com/docs/faq#notion-migration` ｜ 旧库快速切换 `https://21obsidian.com/docs/faq#old-vault-quick-switcher` ｜ 两版对比 `https://21obsidian.com/notion-to-obsidian` ｜ 老用户优惠 `https://21obsidian.com/pricing#old-user-help` ｜ 飞书 `omt_186c965f89cfdb40`
 
 ### P1-05｜Base 视图筛选/分组与官方看板（`FLO.W Kanban`）
 - **先刹车追问**：你是想在总览表里新建筛选视图，还是看板分组显示异常？
@@ -151,7 +151,7 @@
 - **预设短答（手机升级与兼容）**：手机无更新按钮，须先在电脑端检查更新并同步，再**彻底杀掉手机 Obsidian 后台重启**。支持 Mac/Win/Linux、iOS 16.2+、Android（WebView 111+），统一要求 Obsidian `1.14.4+`。电脑端升完了吗？
 - **预设短答（手机找不到右侧面板）**：在手机上点右下角「三条横线」按钮，或在**屏幕正中**往左滑即可拉出右侧 FLO.W 面板——注意别从屏幕最右边缘滑，不然会误触发手机系统的「返回上一页」。你从屏幕正中左滑能拉出来吗？
 - **配图槽位**：无图（C 类文本流）
-- **参考**：`https://21obsidian.com/docs/plugin-update#mobile` ｜ 飞书 `omt_19d3faef124f1c8c`
+- **参考**：系统要求 `https://21obsidian.com/docs/faq#system-requirements` ｜ 手机更新 `https://21obsidian.com/docs/plugin-update#mobile` ｜ 飞书 `omt_19d3faef124f1c8c`
 
 ### P1-09｜同步冲突副本、删不掉旧目录与网盘篡改创建时间
 - **先刹车追问**：你是冒出冲突副本，还是删掉的旧文件夹又冒出来了？

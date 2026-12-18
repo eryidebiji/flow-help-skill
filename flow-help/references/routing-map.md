@@ -19,13 +19,13 @@
 | **无二级领域 / 领域 4 关联页缺失修复 / 专题笔记 MOC** | `faq-presets.md`（`P0-06`）＋ `faq-patches.md`（第 3 节） | `references/docs/sub-items.md` |
 | **速记与周期笔记模板修改 / 日笔记改 Exp 日历失联 / Day Planner 联动日笔记** | `faq-presets.md`（`P0-05`）＋ `faq-patches.md`（第 5 节） | `references/docs/create-template.md` |
 | **公众号剪藏存本地图 / 本地 MD·flomo·Zotero 导入「信息」/ 附件放哪 / Excel 搜不到** | `faq-presets.md`（`P0-07`）＋ `core-mechanics.md`（第 6 节）（按需 `inspect_vault.py`） | `references/docs/info-clipping.md` / `attachment-management.md` |
-| **六类笔记区分 / Ref vs Info / 任务与项目取舍 / 经验沉淀为 0** | `faq-presets.md`（`P0-08`）＋ `faq-patches.md`（第 7 节） | `references/docs/task-or-project.md` |
+| **六类笔记区分 / Ref vs Info / 任务与项目取舍 / 经验沉淀为 0 / 孤岛笔记定义** | `faq-presets.md`（`P0-08`）＋ `faq-patches.md`（第 7 节） | `references/docs/note-management.md` / `task-or-project.md` |
 | **番茄钟没弹窗 / 提示音散落左侧栏 / 打卡补打 / 收藏分组 / 倒数纪念与农历** | `faq-presets.md`（`P2-04`/`P2-05`）＋ `core-mechanics.md`（第 6 节） | `references/docs/focus-timer.md` / `daily-check-in.md` |
 | **插件冲突 / 报表太窄 / 页面铺满 / 字号缩放 / 三文件救急 / 诊断编号** | `faq-presets.md`（`P0-10`）＋ `faq-patches.md`（第 6 节）（按需 `inspect_vault.py`） | `references/docs/plugin-compatibility.md` |
 | **U 盘 exFAT / NAS SMB 报错 / Windows 开机启动慢** | `faq-presets.md`（`P0-11`）＋ `faq-patches.md`（第 18 节）（按需 `inspect_vault.py`） | `references/docs/vault-location.md` |
 | **Base 视图筛选/写公式 / 官方看板 `FLO.W Kanban` / 报表提示视图已丢失** | `references/obsidian-native-guide.md`（一节）＋ `faq-presets.md`（`P0-04`/`P1-05`） | `references/docs/view-organization.md` |
-| **旧库搬家 / Notion 版区别与搬家 / 几十万字旧资料** | `insight-map.md`（四、五节）＋ `faq-presets.md`（`P1-04`） | `references/docs/vault-migration.md` |
-| **AI 协作（WorkBuddy / Claudian / Claude Code / Codex）与 `AGENTS.md`** | `faq-presets.md`（`P1-02`）＋ `faq-patches.md`（第 4 节） | `references/docs/ai-assist.md` |
+| **旧库搬家 / 旧库快速切换降权 / FLO.W Notion 迁移助手（仅限 FLO.W Notion 模板用户）** | `insight-map.md`（四、五节）＋ `faq-presets.md`（`P1-04`） | `references/docs/ai-notion-migration.md` / `vault-migration.md` |
+| **AI 协作（WorkBuddy / Claudian / Codex / 库内 10 个 Skill / `AGENTS.md`）** | `faq-presets.md`（`P1-02`）＋ `faq-patches.md`（第 4 节） | `references/docs/ai-assist.md` / `ai-workbuddy.md` / `ai-claudian.md` / `ai-codex.md` / `ai-vault-skills.md` |
 | **内网断网离线激活 / 同机跨库共享离线凭证 / 导入本地 `.zip` 更新 / 解压失败** | `faq-presets.md`（`P1-10`）＋ `faq-patches.md`（第 0 节） | `references/docs/offline-activation.md` |
 | **手机升级 Core / 找不到右侧栏 / 边缘左滑误返 / 启动进速记 / 兼容版本（`1.14.4+`）** | `faq-presets.md`（`P1-08`）＋ `faq-patches.md`（第 0、16 节） | `references/docs/plugin-update.md` |
 | **收费买断 / 7 天退款与离线例外 / 3 台名额解绑 / 家人共用隔离 / 验证码忘密码 / 小店开通与加群** | `faq-presets.md`（`P1-03`、`P2-01`~`P2-05`）＋ `faq-patches.md`（第 0、19 节） | `references/docs/before-purchase.md` |
@@ -106,7 +106,8 @@
 ### C. 高频题型默认精准 Docs / Blog 锚点（优先发带 `#anchor` 的直达链接）
 | 高频题型 | 首选精准链接 | 补充强链接（二选一，总计 ≤2 条） |
 | --- | --- | --- |
-| **AI 协作 / 怎么让 AI 读懂库（#1 高频，全轮必附）** | `https://21obsidian.com/docs/ai-assist` | `https://21obsidian.com/docs/ai-assist` |
+| **AI 协作 / WorkBuddy·Claudian·Codex·库内 Skill（#1 高频，全轮必附）** | `https://21obsidian.com/docs/ai-assist` | `https://21obsidian.com/docs/ai-workbuddy` / `ai-claudian` / `ai-codex` / `ai-vault-skills` |
+| **FLO.W Notion 迁移到 Obsidian（仅限 FLO.W Notion 模板用户）** | `https://21obsidian.com/docs/ai-notion-migration` | `https://21obsidian.com/docs/faq#notion-migration` |
 | **信息剪藏 / 手机微信剪藏 / 外部工具导入** | `https://21obsidian.com/docs/info-clipping#what-is-info` | `https://21obsidian.com/blog/obsidian-iphone-share-clipping` |
 | **电脑与手机更新插件** | `https://21obsidian.com/docs/plugin-update#mobile` | `https://21obsidian.com/docs/plugin-update` |
 | **为什么平铺、不做多级领域、不建附件子文件夹** | `https://21obsidian.com/blog/flow-obsidian-devlog-03#order-in-finite-space` | `https://21obsidian.com/docs/attachment-management` |
@@ -114,9 +115,12 @@
 | **关联机制 / 边建边联 / 插入关联 Base 表 / 下拉找不到** | `https://21obsidian.com/docs/relation-resolution#link-while-creating` | `https://21obsidian.com/docs/relation-resolution#insert-related-base` |
 | **专题笔记 MOC 与多层级组织** | `https://21obsidian.com/docs/create-topic-note` | `https://www.bilibili.com/video/BV13DymzSEHK` |
 | **手机同步完整流程 / iCloud / RS+OneDrive** | `https://21obsidian.com/docs/core-sync` | `https://21obsidian.com/blog/obsidian-onedrive-sync` 或 `https://21obsidian.com/docs/sync-settings#icloud` |
-| **新增自动路由规则与修改红线** | `https://21obsidian.com/docs/auto-routing#add-route` | `https://21obsidian.com/docs/customization-boundaries#auto-routing` |
-| **六类笔记拿不准 / 任务升格项目 / 交付成果管理** | `https://21obsidian.com/docs/note-management#when-in-doubt` | `https://21obsidian.com/docs/task-to-project` 或 `https://21obsidian.com/docs/outcome-management` |
-| **Windows 开机冷启动慢** | `https://21obsidian.com/docs/faq#windows-slow-startup` | `https://21obsidian.com/docs/vault-location` |
-| **插件冲突排查 / 发标准诊断编号** | `https://21obsidian.com/docs/plugin-compatibility#troubleshoot` | `https://21obsidian.com/docs/faq#send-diagnostics` |
+| **新增自动路由规则 / 状态与 6 类笔记改名红线** | `https://21obsidian.com/docs/faq#rename-status-note-types` | `https://21obsidian.com/docs/auto-routing#add-route` 或 `https://21obsidian.com/docs/customization-boundaries#auto-routing` |
+| **六类笔记拿不准 / 什么是孤岛笔记 / 任务升格项目 / 交付成果管理** | `https://21obsidian.com/docs/note-management#when-in-doubt` | `https://21obsidian.com/docs/note-management#orphan-notes` 或 `https://21obsidian.com/docs/task-to-project` |
+| **领域 4 个关联页缺失修复** | `https://21obsidian.com/docs/faq#area-linked-pages-repair` | `https://21obsidian.com/docs/area-structure#repair` |
+| **插件加载失败勿卸载 / 插件冲突排查 / 发标准诊断编号** | `https://21obsidian.com/docs/faq#plugin-load-failed` | `https://21obsidian.com/docs/plugin-compatibility#troubleshoot` 或 `https://21obsidian.com/docs/faq#send-diagnostics` |
+| **存储禁区（U 盘/NAS/Win iCloud）与 Windows 开机冷启动慢** | `https://21obsidian.com/docs/faq#vault-storage-location` | `https://21obsidian.com/docs/faq#windows-slow-startup` 或 `https://21obsidian.com/docs/vault-location` |
+| **旧库渐进搬家 / 旧库快速切换搜不到（忽略文件降权）** | `https://21obsidian.com/docs/faq#old-vault-quick-switcher` | `https://21obsidian.com/docs/vault-migration` |
 | **专题正文与关联表重复显示** | `https://21obsidian.com/docs/faq#related-base-body-links` | `https://21obsidian.com/docs/create-topic-note` |
-| **内网离线激活与本地 `.zip` 更新** | `https://21obsidian.com/docs/offline-activation` | `https://21obsidian.com/docs/before-purchase#refund` |
+| **内网离线激活、同机多库名额与本地 `.zip` 更新** | `https://21obsidian.com/docs/offline-activation` | `https://21obsidian.com/docs/faq#login-each-device` |
+| **系统与 Obsidian 版本要求（含 Android WebView 111+）** | `https://21obsidian.com/docs/faq#system-requirements` | `https://21obsidian.com/docs/plugin-update#mobile` |

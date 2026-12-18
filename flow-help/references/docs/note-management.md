@@ -2,7 +2,7 @@
 title: 笔记管理
 category: doc/features
 url: https://21obsidian.com/docs/note-management
-updated_at: 2026-11-26
+updated_at: 2026-12-18
 ---
 
 # 笔记管理
@@ -10,7 +10,7 @@ updated_at: 2026-11-26
 > 创建、记录和整理笔记，用笔记类型、属性与关联连接相关内容。
 
 官网原文：https://21obsidian.com/docs/note-management
-可用小节锚点：`#video-tutorial`（视频教程）、`#creating-a-note`（创建笔记的方法）、`#note-types`（笔记类型）、`#log`（Log）、`#type-log`（Log：记录发生的事）、`#ask`（Ask）、`#type-ask`（Ask：留下待解问题）、`#exp`（Exp）、`#type-exp`（Exp：记下亲历经验）、`#how`（How）、`#type-how`（How：整理可用方法）、`#idea`（Idea）、`#type-idea`（Idea：捕捉新的想法）、`#ref`（Ref）、`#type-ref`（Ref：整理可查资料）、`#when-in-doubt`（拿不准时怎样选择）、`#notes-overview`（查看笔记）、`#relating-notes-to-work`（关联笔记）
+可用小节锚点：`#video-tutorial`（视频教程）、`#creating-a-note`（创建笔记的方法）、`#note-types`（笔记类型）、`#log`（Log）、`#type-log`（Log：记录发生的事）、`#ask`（Ask）、`#type-ask`（Ask：留下待解问题）、`#exp`（Exp）、`#type-exp`（Exp：记下亲历经验）、`#how`（How）、`#type-how`（How：整理可用方法）、`#idea`（Idea）、`#type-idea`（Idea：捕捉新的想法）、`#ref`（Ref）、`#type-ref`（Ref：整理可查资料）、`#when-in-doubt`（拿不准时怎样选择）、`#notes-overview`（查看笔记）、`#relating-notes-to-work`（关联笔记）、`#orphan-notes`（什么是孤岛笔记）
 
 ## 视频教程 {#video-tutorial}
 
@@ -168,3 +168,18 @@ Ref 用来保存**经过自己筛选**、提炼和整理的参考内容，例如
 具体怎样在笔记属性中搜索和填写内链、创建内容时同时建立关联，以及在页面里集中查看关联内容，可以继续阅读 [FLO.W 如何创建关联](https://21obsidian.com/docs/relation-resolution)。
 
 同一个主题下的笔记多了，想集中到一页查看时，可以选一篇笔记作为专题笔记，做法见 [创建专题笔记](https://21obsidian.com/docs/create-topic-note)。
+
+### 什么是孤岛笔记 {#orphan-notes}
+
+在 FLO.W 报表总览里，**孤岛笔记**指既没有用有效双链连出去、也没有被库里其他有效文档连进来的普通「笔记（Note）」。
+
+只统计普通笔记，任务、项目、领域和剪藏都不计入孤岛笔记。只要正文里的 `[[双链]]` 或顶部属性里的关联字段（如关联领域、关联项目、关联笔记）存在至少一条有效连出或连入，这篇笔记就不再算孤岛笔记。
+
+以下四种连接不算有效关联，即便存在，笔记仍会计入孤岛笔记：
+
+- 笔记自己链接自己
+- 指向尚未创建文档的空链接，或没加 `[[ ]]` 的纯文字
+- 正文里只插入图片、PDF 等非 Markdown 附件
+- 只和日、周、月、季、年等周期笔记（或排除目录里的文档）相连，例如仅通过「来自速记」连着日笔记
+
+报表默认不统计 `笔记/Log` 下的周期笔记与复盘，也不统计 `.obsidian`、`.trash` 和 `工具` 文件夹。如需额外排除特定目录或命名规律，可以在 FLO.W Core 设置中心的「报表排除文件夹」「孤岛笔记排除文件夹」和「孤岛笔记正则排除」中补充。

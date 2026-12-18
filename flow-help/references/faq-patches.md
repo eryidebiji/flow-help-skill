@@ -48,12 +48,12 @@
 
 ### 3. 领域层级与缺失关联页恢复
 - 领域必须通过「创建领域」建在 `领域/` 根目录，手动把项目改领域或套子文件夹不生效；需要多层归类改用「主项目 + 子项目」或「专题笔记 + 内嵌 Base」（`https://21obsidian.com/docs/sub-items`）。
-- 领域 4 个关联文件缺失：别手建空文件，去电脑端「FLO.W Core 设置 → 领域管理」点「修复」。
+- 领域 4 个关联文件缺失：别手建空文件，去电脑端「FLO.W Core 设置 → 自动路由 → 领域 → 点击右侧『修复』→ 点击『更新』」（参考 `https://21obsidian.com/docs/faq#area-linked-pages-repair` 与 `https://21obsidian.com/docs/area-structure#repair`）。
 
 ### 4. AI 协作、旧库并行与 Notion 搬家预期
 - 外部 AI（WorkBuddy / Claudian / Claude Code / Codex）操作库前，必先读取 `工具/插件/AI/AGENTS.md`，且保持 Obsidian 开启让自动路由生效（`https://21obsidian.com/docs/ai-assist`）。
 - 新买 FLO.W 须用「管理仓库 → **打开本地仓库**」独立打开最内层目录，绝不嵌套塞进旧库；刚上手先双库并行，用熟再分批搬旧笔记（`https://21obsidian.com/docs/vault-migration`）。
-- **从 FLO.W Notion 搬家到 Obsidian**：官方已提供纯只读迁移工具 **`FLO.W Notion 迁移助手`（`flow-notion-to-obsidian`）**，可在 WorkBuddy SkillHub 或 GitHub（`https://github.com/eryidebiji/flow-notion-to-obsidian-skill`）获取，全程只读不改原 Notion 数据，建议先用全新空白备用库试搬核对效果；刚上手也仍支持先双库并行熟悉后再分批迁移。
+- **从 FLO.W Notion 搬家到 Obsidian（仅适用于曾经购买并使用过 FLO.W Notion 模板的用户，不适用于普通自建 Notion 页面或其他笔记软件）**：官方已提供纯只读迁移工具 **`FLO.W Notion 迁移助手`（`flow-notion-to-obsidian`）**，可在 WorkBuddy SkillHub 或 GitHub（`https://github.com/eryidebiji/flow-notion-to-obsidian-skill`）获取，完整图文教程见 `https://21obsidian.com/docs/ai-notion-migration`（FAQ 见 `https://21obsidian.com/docs/faq#notion-migration`），全程只读不改原 Notion 数据，建议先用全新空白备用库试搬核对效果；刚上手也仍支持先双库并行熟悉后再分批迁移。
 
 ### 5. 速记、周期笔记模板与第三方 Day Planner 联动
 - 周期模板路径：`工具/插件/FLO.W Core/模板/周期笔记模板`，通过右侧面板「动作 → 当前页 → 编辑模板」修改，保留 `### 快速捕捉` 与 `### 今日打卡` 标题且保持 `Log` 类型；`{{date}}` 核心模板占位符不生效。
@@ -71,13 +71,14 @@
 ### 7. 六类笔记与统计口径
 - 只有 `Note` 计入报表「经验沉淀」，`Task`/`Project` 计入行动执行；外采原文放 `Info`，自己消化整理的参考放 `Ref`；任务与项目改顶部 `FLO.W` 属性随时互转。
 - 字数统计不支持总字数一键清零，单日可点日历清零；迁移进来的旧历史文件可在报表设置里加入排除目录避免污染统计。
+- **孤岛笔记定义**（`https://21obsidian.com/docs/note-management#orphan-notes`）：报表只统计普通「笔记（Note）」，任务/项目/领域/剪藏不计入；正文 `[[双链]]` 或顶部属性关联存在至少 1 条有效连出或连入即不再算孤岛。自己链自己、未创建的空链接或纯文字、仅插图片/PDF 等非 Markdown 附件、仅与周期笔记或排除目录相连（如仅靠「来自速记」连日笔记）均不算有效关联；默认排除 `笔记/Log`、`.obsidian`、`.trash`、`工具`，可在设置中心补充排除规则。
 
 ### 8. 功能边界与竞品对比
 - 暂不内置/不排期：记账、甘特图、思维导图、内置循环任务、自定义扩展报表图表、安卓独立速记小组件、农历倒数、报表塞窄侧栏；合法替代仅可用 Obsidian 社区插件搭配双链或原生手工流程（**严禁提出通过修改 FLO.W 插件本体来实现的替代办法**；提到第三方插件须附防幻觉提醒）。用户有诉求时主动询问是否提交 **GitHub Issue** 或填写**飞书反馈表单**，绝不主动引导发邮件或去飞书群提需求。
 
 ### 9–17. 高频微机制备忘
 - **日程日历**：须同时满足 `任务类型 = 日程` + 填了计划开始/结束 + 开启 `Calendar Bases`（非普通 `Calendar`）。
-- **未读剪藏**：行动页「未读剪藏」只筛选 `Status = Todo` 的剪藏；0 剪藏显示「1 条未设置」删除出厂 `信息/README.md` 即可。
+- **未读剪藏**：行动页「未读剪藏」只筛选 `Status = Todo` 的剪藏；0 剪藏显示「1 条未设置」已在 FLO.W Core `1.0.41` 修复，优先引导更新至 `1.0.41+`（旧版本暂无法更新时再删出厂 `信息/README.md`）。
 - **下拉残留旧选项**：常见是 3 篇默认示例笔记仍引用旧值，在全局搜索 `[关联领域:旧名字]` 清空即可。
 - **同步冲突副本与创建时间被改**：部分网盘会篡改创建时间导致报表日期偏移；冲突时先整库备份再留最新稿，等全部设备同步完再删旧目录。
 - **重置干净库与复制丢插件**：融合旧库太乱想重置，直接重新解压原压缩包打开即可；手动复制库前务必显示隐藏文件，避免漏拷 `.obsidian`。

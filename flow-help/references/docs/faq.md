@@ -2,7 +2,7 @@
 title: 常见问题
 category: doc/general
 url: https://21obsidian.com/docs/faq
-updated_at: 2026-12-03
+updated_at: 2026-12-18
 ---
 
 # 常见问题
@@ -10,7 +10,7 @@ updated_at: 2026-12-03
 > 交流群里被反复问到的零散问题，按问题标题查找，展开即可看到解答。
 
 官网原文：https://21obsidian.com/docs/faq
-可用小节锚点：`#install-and-sync`（安装与同步）、`#open-right-folder`（打开笔记库后，左侧没有「FLO.W 系统」）、`#mobile-no-plugin`（同步到手机或另一台电脑后，看不到 FLO.W 插件）、`#mobile-trial`（手机上显示「体验期」或「未激活」）、`#mobile-open-panel`（手机上怎么打开 FLO.W 面板和报表）、`#login-each-device`（每台设备都要登录吗）、`#obsidian-account`（Obsidian 账号和 FLO.W 账号是什么关系，邮箱要一致吗）、`#plugin-update`（插件怎么更新？为什么没有收到更新提示）、`#into-existing-vault`（能不能把 FLO.W 放进我原来的笔记库里）、`#windows-slow-startup`（Windows 开机后打开很慢，或者卡在「正在加载插件」怎么办？）、`#system-requirements`（对 Obsidian 版本和运行环境有什么要求）、`#files`（文件与目录）、`#rename-folders`（「FLO.W 系统」和预设文件夹能改名吗）、`#attachments-location`（粘贴进笔记的图片和附件存在哪）、`#new-file-in-inbox`（新建的 Base、Canvas 为什么跑到了 Inbox）、`#all-notes-new-in-ref`（在「全部笔记」数据库里新建，笔记变成了 Ref）、`#outside-routing-folder`（当前页只剩「移到任务文件夹」，其他按钮不见了）、`#custom-info-source`（除了网页剪藏，怎么把 Zotero、Codex 等工具的内容收进「信息」）、`#deleted-files`（误删的笔记在哪里找回）、`#relations`（关联与属性）、`#name-not-linked`（为什么填了名称却没有关联？）、`#new-area-not-in-dropdown`（关联领域、项目或笔记时，下拉里找不到它）、`#link-full-path`（复制内链以前是文件名，现在变成了路径）、`#clip-relation-field`（剪藏为什么没有关联领域、关联项目这些属性）、`#base-search-scope`（在「关联笔记」表格里搜索，搜不到库里已有的笔记）、`#deleted-value-in-dropdown`（属性下拉里还有已经删掉的选项）、`#project-tables-body-links`（任务正文里写了项目的链接，项目页的关联任务表里却看不到这条任务）、`#related-base-body-links`（正文里链接了一篇笔记，它又出现在下面的「关联笔记」表里）、`#linked-other-side-empty`（关联了以后，为什么另一篇文档里没有显示）、`#areas`（领域）、`#area-by-button-only`（把项目改成领域，或者手动建文件夹，都没有变成领域）、`#area-page-edit`（领域页面里预设的说明文字，能删掉改成自己的吗）、`#no-sub-area`（领域能不能再分出子领域）、`#sample-area-body-links`（任务正文里写了示例领域的链接，示例领域页上却看不到这条任务）、`#area-rename-leftover`（领域改名后，其他设备上旧名字的领域还在）、`#tasks-and-schedule`（任务与日程）、`#calendar-task-missing`（排了时间的任务，没有出现在日程日历里）、`#calendar-unknown-view`（日程日历显示「数据库配置了未知视图类型：calendar」）、`#quick-capture`（速记）、`#quick-capture-newline`（速记里怎么换行）、`#quick-capture-converted`（速记转成任务或笔记后，怎么找到它）、`#startup-quick-capture`（能不能一打开 Obsidian 就直接进入速记）、`#templates-and-titles`（模板与标题）、`#title-date-why`（除了日笔记，其他笔记的标题为什么也要带日期）、`#title-date-prefix`（新建的笔记标题前面总带着日期，怎么去掉）、`#daily-title-format`（日笔记的标题能改成 2026-09-15 这样的日期格式吗）、`#periodic-template-edit`（日笔记模板在哪里改？打开后是只读的）、`#reports`（报表）、`#report-view-missing`（点击报表时，提示「绑定的 View 已丢失」）、`#ai-and-feedback`（AI 与问题反馈）、`#ai-skills`（怎么让 AI 帮我使用 FLO.W）、`#send-diagnostics`（遇到问题，怎么把情况发给作者）
+可用小节锚点：`#install-and-sync`（安装与同步）、`#open-right-folder`（打开笔记库后，左侧没有「FLO.W 系统」）、`#mobile-no-plugin`（同步到手机或另一台电脑后，看不到 FLO.W 插件）、`#mobile-trial`（手机上显示「体验期」或「未激活」）、`#mobile-open-panel`（手机上怎么打开 FLO.W 面板和报表）、`#login-each-device`（每台设备都要登录吗？同机多库和内网电脑怎么算）、`#obsidian-account`（Obsidian 账号和 FLO.W 账号是什么关系，邮箱要一致吗）、`#plugin-update`（插件怎么更新？为什么没有收到更新提示）、`#plugin-load-failed`（打开提示「加载失败」或「插件不再活动」怎么办）、`#into-existing-vault`（能不能把 FLO.W 放进我原来的笔记库里）、`#notion-migration`（从 FLO.W Notion 换到 FLO.W Obsidian，怎么把旧数据搬过来）、`#windows-slow-startup`（Windows 开机后打开很慢，或者卡在「正在加载插件」怎么办？）、`#system-requirements`（对 Obsidian 版本和运行环境有什么要求）、`#files`（文件与目录）、`#rename-folders`（「FLO.W 系统」和预设文件夹能改名吗）、`#rename-status-note-types`（英文状态和 6 种笔记类型能改成中文或自己增删吗）、`#old-vault-quick-switcher`（旧库迁入 FLO.W 后，快速切换搜索里旧库总排在前面）、`#attachments-location`（粘贴进笔记的图片和附件存在哪）、`#vault-storage-location`（笔记库能直接放 U 盘、NAS 网络盘或网盘挂载盘里吗）、`#new-file-in-inbox`（新建的 Base、Canvas 为什么跑到了 Inbox）、`#all-notes-new-in-ref`（在「全部笔记」数据库里新建，笔记变成了 Ref）、`#outside-routing-folder`（当前页只剩「移到任务文件夹」，其他按钮不见了）、`#custom-info-source`（除了网页剪藏，怎么把 Zotero、Codex 等工具的内容收进「信息」）、`#deleted-files`（误删的笔记在哪里找回）、`#relations`（关联与属性）、`#name-not-linked`（为什么填了名称却没有关联？）、`#new-area-not-in-dropdown`（关联领域、项目或笔记时，下拉里找不到它）、`#link-full-path`（复制内链以前是文件名，现在变成了路径）、`#clip-relation-field`（剪藏为什么没有关联领域、关联项目这些属性）、`#base-search-scope`（在「关联笔记」表格里搜索，搜不到库里已有的笔记）、`#deleted-value-in-dropdown`（属性下拉里还有已经删掉的选项）、`#project-tables-body-links`（任务正文里写了项目的链接，项目页的关联任务表里却看不到这条任务）、`#related-base-body-links`（正文里链接了一篇笔记，它又出现在下面的「关联笔记」表里）、`#linked-other-side-empty`（关联了以后，为什么另一篇文档里没有显示）、`#areas`（领域）、`#area-by-button-only`（把项目改成领域，或者手动建文件夹，都没有变成领域）、`#area-page-edit`（领域页面里预设的说明文字，能删掉改成自己的吗）、`#no-sub-area`（领域能不能再分出子领域）、`#sample-area-body-links`（任务正文里写了示例领域的链接，示例领域页上却看不到这条任务）、`#area-rename-leftover`（领域改名后，其他设备上旧名字的领域还在）、`#area-linked-pages-repair`（领域文件夹下的 4 个关联页面少了或变空怎么恢复）、`#tasks-and-schedule`（任务与日程）、`#calendar-task-missing`（排了时间的任务，没有出现在日程日历里）、`#calendar-unknown-view`（日程日历显示「数据库配置了未知视图类型：calendar」）、`#quick-capture`（速记）、`#quick-capture-newline`（速记里怎么换行）、`#quick-capture-converted`（速记转成任务或笔记后，怎么找到它）、`#startup-quick-capture`（能不能一打开 Obsidian 就直接进入速记）、`#templates-and-titles`（模板与标题）、`#title-date-why`（除了日笔记，其他笔记的标题为什么也要带日期）、`#title-date-prefix`（新建的笔记标题前面总带着日期，怎么去掉）、`#daily-title-format`（日笔记的标题能改成 2026-09-15 这样的日期格式吗）、`#periodic-template-edit`（日笔记模板在哪里改？打开后是只读的）、`#reports`（报表）、`#report-view-missing`（点击报表时，提示「绑定的 View 已丢失」）、`#ai-and-feedback`（AI 与问题反馈）、`#ai-skills`（怎么让 AI 帮我使用 FLO.W）、`#send-diagnostics`（遇到问题，怎么把情况发给作者）
 
 这里收集交流群里被反复问到的零散问题。点击问题标题展开解答；标题右侧的链接按钮可以复制这一条的地址。
 
@@ -68,8 +68,18 @@ updated_at: 2026-12-03
 >
 > 菜单里没有这两项，说明 FLO.W Core 还没有在手机上运行，按 [退出受限模式，刷新并开启 Core](https://21obsidian.com/docs/core-sync#enable-mobile-plugins) 操作一遍。
 
-> [!question]- 每台设备都要登录吗 {#login-each-device}
-> 每台电脑都需要在 FLO.W Core 里登录一次，每台都会占用一个设备名额。手机不用登录，从电脑同步过去后会自动激活，见 [手机上显示「体验期」或「未激活」](https://21obsidian.com/docs/faq#mobile-trial)。
+> [!question]- 每台设备都要登录吗？同机多库和内网电脑怎么算 {#login-each-device}
+> 每台电脑都需要在 FLO.W Core 里登录一次，按电脑台数占用设备名额。同一台电脑上打开多个 FLO.W 笔记库（例如正式库和测试库）只占 1 个名额；更换电脑时，登录官网 [我的设备](https://21obsidian.com/account/devices) 自助解绑旧设备即可释放名额。
+>
+> 手机和平板不需要登录，从电脑同步过去会自动激活，也不占名额，详见 [手机上显示体验期或未激活](https://21obsidian.com/docs/faq#mobile-trial)。
+>
+> **完全不联网的内网电脑也可以正常使用**（需 FLO.W Core 1.0.40 及以上版本）：
+>
+> 1. 先在联网电脑下载最新版完整库（如迁移已有旧库，务必先在联网电脑把 FLO.W Core 更新到 1.0.40 及以上），再整体拷贝到内网电脑打开
+> 2. 在内网电脑进入「FLO.W Core 设置 → 实验区域 → 内网离线 → 开始激活」，导出或复制 64 位设备识别码
+> 3. 回到联网电脑登录官网 [我的设备](https://21obsidian.com/account/devices)，展开「离线激活」导入设备识别码生成 `.json` 激活文件，拷回内网电脑导入即可
+>
+> 内网电脑因无法联网远程停用，首次生成离线激活文件前需确认放弃 7 天无理由退款。详细图文步骤见 [内网离线激活与更新](https://21obsidian.com/docs/offline-activation)。
 
 > [!question]- Obsidian 账号和 FLO.W 账号是什么关系，邮箱要一致吗 {#obsidian-account}
 > Obsidian 的账号和 FLO.W 的账号互不相关：Obsidian 账号只用于官方同步和发布，FLO.W 账号只用于插件的使用权限和更新。两者的邮箱不需要一致，切换或退出 Obsidian 账号，也不会影响笔记和插件。
@@ -81,6 +91,25 @@ updated_at: 2026-12-03
 >
 > Core 1.0.35 及以后的版本每天会自动检查一次，有新版本时在 Obsidian 左下角提示。没看到提示，可能是版本还在 1.0.34 或更早，或者今天还没检查到，或者之前点过「本版不再提醒」，手动检查一次即可。手机端没有检查更新按钮，电脑更新后同步过去，再从后台关掉 Obsidian 重新打开。完整说明见 [插件更新](https://21obsidian.com/docs/plugin-update)。
 
+> [!question]- 打开提示「加载失败」或「插件不再活动」怎么办 {#plugin-load-failed}
+> 不要在第三方插件列表里点击卸载 FLO.W Core，卸载会把整个插件目录连同你的个人配置文件 `data.json` 一起删除。
+>
+> 先按下面三步排查并恢复：
+>
+> 1. **检查是不是进入了受限模式或开关被关闭**
+>
+>    进入「设置 → 第三方插件」，如果顶部显示受限模式已开启，先点「退出受限模式」。再看下方「已安装插件」里的 FLO.W Core，开关处于关闭状态时直接重新打开。
+>
+> 2. **覆盖更新三个程序文件，保留原有配置**
+>
+>    如果列表里找不到 FLO.W Core，或打开开关仍提示加载失败，多半是同步或更新途中程序文件残缺。先备份笔记库里 `.obsidian/plugins/flow-core/` 文件夹并彻底退出 Obsidian，再去官网 [下载页](/settings/download) 重新下载最新版完整库或离线更新包解压到别处，只把里面的 `main.js`、`manifest.json`、`styles.css` 三个文件覆盖到原库的 `.obsidian/plugins/flow-core/` 里，保留原 `data.json` 不覆盖，再重启 Obsidian 打开开关。
+>
+> 3. **检查 Obsidian 底层安装版本**
+>
+>    如果覆盖后依然报错，确认桌面端已前往 [Obsidian 官网](https://obsidian.md/zh/download) 下载最新安装包覆盖安装（详见 [对 Obsidian 版本和运行环境有什么要求](https://21obsidian.com/docs/faq#system-requirements)）。
+>
+> 插件重新启用后，关掉旧的「插件不再活动」标签页，点左侧功能区的「FLO.W 面板」图标即可找回右侧面板。
+
 > [!question]- 能不能把 FLO.W 放进我原来的笔记库里 {#into-existing-vault}
 > 不能。FLO.W 需要作为一个独立的笔记库打开，放进原来笔记库的根目录或子文件夹里，自动路由都无法正常工作。
 >
@@ -89,6 +118,15 @@ updated_at: 2026-12-03
 > （配图说明：原来的笔记库整个放进 FLO.W Obsidian）
 >
 > 刚开始使用时，更推荐先让两个库并行，熟悉之后再迁移。迁移前务必备份，完整步骤见 [旧库迁入](https://21obsidian.com/docs/vault-migration)。
+
+> [!question]- 从 FLO.W Notion 换到 FLO.W Obsidian，怎么把旧数据搬过来 {#notion-migration}
+> 官方提供的「FLO.W Notion 迁移助手」**仅适用于曾经购买并使用过 FLO.W Notion 模板的用户**，不适用于普通自建 Notion 页面或其他笔记软件。如果你想迁入原有本地 Obsidian 旧库，请看 [旧库迁入](https://21obsidian.com/docs/vault-migration)。
+>
+> 使用 FLO.W Notion 模板的用户不用手动复制粘贴，也不用导出 Notion 压缩包。在电脑端安装「FLO.W Notion 迁移助手」（支持 WorkBuddy 技能市场与 GitHub）后，工具会在本机只读拉取核心数据，整理落库并保留历史编辑时间、模块关联与原图，原 Notion 里的内容不会被改动。
+>
+> 搬运前请下载一份全新空白 FLO.W 完整库解压到硬盘且先不要打开，不要直接往日常在用的旧库里迁移。如果你还在观望是否彻底切换，也可以先让旧数据留在 Notion，新内容在 FLO.W Obsidian 里跑顺后再分批搬运。
+>
+> 完整准备清单、推荐模型与操作步骤见 [Notion 迁移助手](https://21obsidian.com/docs/ai-notion-migration)。
 
 > [!question]- Windows 开机后打开很慢，或者卡在「正在加载插件」怎么办？ {#windows-slow-startup}
 > 电脑刚开机时，Windows 安全中心的实时保护会重新扫描笔记库和插件脚本，或者云盘还没把文件同步到本地，打开 Obsidian 时就会在加载插件阶段停很久，同电脑上其他笔记库也会受影响。按下面两步排查。
@@ -113,9 +151,11 @@ updated_at: 2026-12-03
 > 如果排查完仍然很慢，可以打开 Obsidian「设置 → 社区插件」，打开「调试启动时间」后重启 Obsidian，看哪一项耗时最长；确认是 FLO.W Core 导致时，按 [发送诊断报告](https://21obsidian.com/docs/faq#send-diagnostics) 附上截图发过来排查。
 
 > [!question]- 对 Obsidian 版本和运行环境有什么要求 {#system-requirements}
-> FLO.W Obsidian 与 FLO.W Core 需要在 Obsidian 1.14.4 及以上版本中运行，手机端建议使用 iOS 16.2+ 或较新的 Android 系统。
+> FLO.W Obsidian 与 FLO.W Core 需要在 Obsidian 1.14.4 及以上版本中运行。手机端建议使用 iOS 16.2 及以上系统，或较新的 Android 系统（Android WebView 111 及以上）。
 >
-> 在线更新、内网离线激活、独立小窗与模板管理仅桌面端提供。如果桌面端执行离线更新时提示解压失败，请前往 [Obsidian 官网](https://obsidian.md/zh/download) 重新下载并安装最新安装包。
+> 在线更新、内网离线激活、离线更新包安装、独立小窗、Base 左侧视图切换栏、模板管理与领域改名仅在桌面端提供。
+>
+> 如果桌面端老用户遇到离线更新提示解压失败，或插件加载异常，请前往 [Obsidian 官网](https://obsidian.md/zh/download) 重新下载最新安装包覆盖安装，不要只在软件内点击更新。
 
 ## 文件与目录 {#files}
 
@@ -125,6 +165,27 @@ updated_at: 2026-12-03
 > （配图说明：默认分区可以改名，预设文件夹不能改名）
 >
 > 你可以在「FLO.W 系统」之外新建自己的分区和文件夹，用来放原来的笔记，它们不受自动路由影响。做法见 [文件目录](https://21obsidian.com/docs/file-directory)。
+
+> [!question]- 英文状态和 6 种笔记类型能改成中文或自己增删吗 {#rename-status-note-types}
+> 系统预设的核心英文状态值（`Todo`、`Doing`、`Done`）和核心属性名不要改成中文。FLO.W Core 按字面值识别状态并执行自动路由、标记完成、报表进度、今日行动、未读剪藏与看板联动，直接改掉内置值会断开这些功能。
+>
+> 笔记下预设的 6 种类型（`Log`、`Ref`、`How`、`Exp`、`Idea`、`Ask`）也建议保留原名称，不要在访达或资源管理器里直接改文件夹名。如果确实需要新增中文状态或自定义笔记分类，可以到「FLO.W Core 设置 → 自动路由」点击下方「添加路由」新增；但内置 `.base` 视图的筛选条件不会自动跟着改，需要时再手动在视图筛选里补上。
+>
+> 写一篇笔记时，如果感觉同时像 `Exp`、`How` 和 `Idea`，不用纠结完美归类，按你最想在以后怎么用它选一个主类型即可。需要从多个角度找到它时，通过关联项目、关联领域或标签补充，比反复拆类型更省心。
+>
+> 完整的修改红线见 [哪些能改，哪些不能改](https://21obsidian.com/docs/customization-boundaries)，6 种笔记类型的定位见 [笔记管理](https://21obsidian.com/docs/note-management#note-types)。
+
+> [!question]- 旧库迁入 FLO.W 后，快速切换搜索里旧库总排在前面 {#old-vault-quick-switcher}
+> 这是 Obsidian 原生快速切换（`Cmd + O` 或 `Ctrl + O`）的默认排序行为，FLO.W 没有改动过搜索与排序逻辑。快速切换按文件名和别名的匹配程度打分，不会自动把「笔记」文件夹排在「旧库」前面。
+>
+> 想让旧库里的文档自动沉到底部，可以按下面步骤调整：
+>
+> 1. 打开 Obsidian「设置 → 文件与链接」，找到「忽略文件」，点击右侧「管理」
+> 2. **保留系统默认的 `工具/` 不要删**，再新增一行填上旧库文件夹路径（例如 `旧库/`）
+>
+> 设置后，快速切换和 `[[` 补全里仍能搜到旧库笔记，但它们会排在最后且以浅色显示，「笔记」里的内容会稳排在最前面。
+>
+> 需要注意一个边界：加入「忽略文件」的文件夹会被全局搜索、关系图谱、标签列表和 Base 视图跳过。如果你平时还要用全局搜索查旧库，就不要加进「忽略文件」，改在快速切换里带目录前缀搜索（例如输入 `笔记/ 关键词`）即可。旧库迁入方法见 [旧库迁入](https://21obsidian.com/docs/vault-migration)。
 
 > [!question]- 粘贴进笔记的图片和附件存在哪 {#attachments-location}
 > 往笔记里粘贴或拖入图片、PDF 后，文件本身都存放在「工具 → 附件」文件夹里，笔记中只保存一条指向它的链接。
@@ -138,6 +199,16 @@ updated_at: 2026-12-03
 > 在笔记里用 `[[` 引用附件时，如果搜不到 xmind、html、Excel 这类文件，到 Obsidian「设置 → 文件与链接」打开「检测所有类型的文件」。这个开关是每个笔记库单独设置的，在 FLO.W 笔记库里需要单独打开一次。
 >
 > 剪藏的网页文章里，图片默认还是网络链接。打开文章后，在命令面板（Ctrl/Cmd + P）里搜索「下载」，可以把当前文档里的图片下载到这个文件夹，链接会自动改成本地图片。想在剪藏时自动下载，可以参考 [剪藏时自动下载图片](https://21obsidian.com/blog/obsidian-web-clipper-auto-download-images)。
+
+> [!question]- 笔记库能直接放 U 盘、NAS 网络盘或网盘挂载盘里吗 {#vault-storage-location}
+> 不建议。FLO.W Core 新建或移动笔记时，会借助文件系统的硬链接机制防止覆盖同名文件。把笔记库直接放在不支持硬链接的存储位置里，会导致新建周期笔记失败、速记写不进日笔记、改状态后自动路由无法移动文件。
+>
+> 对照官网存储位置说明，以下两类位置不要直接放笔记库：
+>
+> - **已确认不兼容的位置**，exFAT 或 FAT32 格式的 U 盘和移动硬盘、在 Mac 访达用「连接服务器」打开的 NAS 文件夹、Google Drive 电脑版虚拟磁盘
+> - **尚未完整验证、暂不建议的位置**，Windows 上打开的 NAS 共享文件夹、设置为「按需下载」的 OneDrive 文件夹、Dropbox 文件夹、用 WebDAV 挂载成磁盘的网盘
+>
+> 稳妥做法是把笔记库直接放在电脑本机硬盘里（只在苹果设备之间使用时可放 iCloud 云盘），跨设备再配合同步工具使用。完整说明与迁回本机硬盘的步骤见 [笔记库放在哪里](https://21obsidian.com/docs/vault-location)。
 
 > [!question]- 新建的 Base、Canvas 为什么跑到了 Inbox {#new-file-in-inbox}
 > 在动作面板里点「创建 Canvas」或「创建 Base」，新文件没有进入笔记、任务这些文件夹，而是出现在 Inbox 里。
@@ -382,6 +453,19 @@ updated_at: 2026-12-03
 >
 > 拿不准哪些要留，先别删，到交流群发帖。
 
+> [!question]- 领域文件夹下的 4 个关联页面少了或变空怎么恢复 {#area-linked-pages-repair}
+> 不要在文件列表里手动新建空白笔记来补，手动建出来的文件缺少内置的数据库筛选规则，关联内容不会自动显示。
+>
+> 直接用电脑端设置里的修复功能就能一键补齐：
+>
+> 1. 打开「FLO.W Core 设置 → 自动路由 → 领域」
+> 2. 找到缺少页面或内容变空的领域，点击该行右侧的「修复」
+> 3. 在弹出窗口里查看四个关联页（关联项目、关联任务、关联笔记、关联剪藏）的状态，看到「丢失」或「失效」时点击「更新」
+>
+> 系统会自动补建丢失的关联页并把筛选规则重新指向当前领域本体，你在数据库里自己加过的列、排序和自定义筛选都会保留。
+>
+> 如果四个状态全部显示「正常」但依然看不到某篇文档，请检查该文档是否放进了对应目录，以及关联属性里是否误选成了关联页而非领域本体，详见 [修复变空的关联页](https://21obsidian.com/docs/area-structure#repair)。
+
 ## 任务与日程 {#tasks-and-schedule}
 
 > [!question]- 排了时间的任务，没有出现在日程日历里 {#calendar-task-missing}
@@ -508,11 +592,12 @@ updated_at: 2026-12-03
 ## AI 与问题反馈 {#ai-and-feedback}
 
 > [!question]- 怎么让 AI 帮我使用 FLO.W {#ai-skills}
-> FLO.W 不自带 AI 对话功能，但笔记库里预设了 10 个 FLO.W Skill，写明了这套系统的结构和各种操作规则，放在「工具 → 插件 → AI → skills」里。
+> FLO.W 不自带 AI 对话功能，但可以搭配电脑端本地 AI 工具一起用：
 >
-> （配图说明：FLO.W Skill 所在位置）
+> 1. **装好「FLO.W 使用助手」总入口**，国内首选 WorkBuddy 技能市场一键安装，完整步骤见 [AI 辅助基础说明](https://21obsidian.com/docs/ai-assist)
+> 2. **自动衔接库内 10 个内置 Skill**，整理速记、建任务或起草复盘时会自动读取 `工具/插件/AI/` 里的 10 个内置 Skill 执行，分工见 [库内 10 个 Skill](https://21obsidian.com/docs/ai-vault-skills)
 >
-> 使用时有两种方式：在 Obsidian 里安装一个 AI 插件，比如 Claudian，并按它的说明接入你自己的模型；或者用 Codex、Claude 这类能读写本地文件的 AI 工具，直接打开 FLO.W Obsidian 文件夹。无论哪种，先让 AI 读一遍 skills 文件夹，再提出你的问题，它就会按 FLO.W 的规则回答和操作。
+> （配图说明：工具/插件/AI 文件夹结构与 10 个 FLO.W Skill）
 
 > [!question]- 遇到问题，怎么把情况发给作者 {#send-diagnostics}
 > 先用 FLO.W 自带的诊断功能生成一份诊断结果。打开 FLO.W Core 设置中心，进入「诊断报告 → 诊断」，点「生成诊断」：

@@ -1,55 +1,52 @@
 ---
-title: AI 辅助
-category: doc/features
+title: 基础说明
+category: doc/ai
 url: https://21obsidian.com/docs/ai-assist
-updated_at: 2026-10-02
+updated_at: 
 ---
 
-# AI 辅助
+# 基础说明
 
-> 让你常用的 AI 先读 FLO.W 的 Skill，再请它帮你整理、创建和回顾。
+> 分清 FLO.W 使用助手与库内 10 个 Skill 的分工，了解推荐模型与安全底线，再按手上的工具进入对应教程。
 
 官网原文：https://21obsidian.com/docs/ai-assist
-可用小节锚点：`#read-skills`（让 AI 读懂 FLO.W）、`#ask`（直接说要做什么）、`#customize`（修改 AI 规则）、`#notes`（注意事项）
+可用小节锚点：`#choose-tool`（先选你手上的工具）、`#safety-rules`（使用前必守的三条底线）、`#faq`（常见疑问）
 
-FLO.W 本身不带 AI，但笔记库里预设了 10 个 Skill，写明了这套系统的结构和各种操作的规则。你平时用哪个 AI，就让它先读这些 Skill，它就能按 FLO.W 的方式帮你做事。
+用 FLO.W 时遇到同步方案拿不准、配置异常查不出原因，或者手头积了不少速记和剪藏想整理，全靠自己翻文档、逐条手改很费时间。
 
-## 让 AI 读懂 FLO.W {#read-skills}
+在电脑端本地 AI 工具里装好「FLO.W 使用助手」这一个总入口，查手册排错和整理笔记都能直接交给它。
 
-Skill 放在「工具/插件/AI」中。
+（配图说明：FLO.W 使用助手与库内 10 个 Skill 的分工与自动衔接）
 
-（配图说明：FLO.W Skill 所在位置）
+> [!info] 适用范围与推荐模型
+> 本系列仅提供电脑端（Mac 与 Windows）的操作教程。模型能力直接影响准确度，优先选用 `Opus 5.5` 或 `Astra 6.3` 等第一梯队模型，国内或开源模型至少选用 `DeepSeek-V4.1-Flash` 及以上版本。
 
-开始对话前，先对 AI 说：
+## 先选你手上的工具 {#choose-tool}
 
-```text
-先阅读 工具/插件/AI/AGENTS.md，再按里面的指引处理我的需求。
-```
+- **[WorkBuddy 教程](https://21obsidian.com/docs/ai-workbuddy)**（零基础首选）：国内直连免费起步，不用碰命令行，技能市场一键安装
+- **[Claudian 教程](https://21obsidian.com/docs/ai-claudian)**（Obsidian 插件）：需本机先装好 Codex 或 Claude Code，在侧边栏直接对话
+- **[Codex 教程](https://21obsidian.com/docs/ai-codex)**（ChatGPT 桌面端）：适合已有 ChatGPT 账号，打开笔记库目录直接对话
+- **[Notion 迁移助手](https://21obsidian.com/docs/ai-notion-migration)**（旧库一次性搬家，仅适用于曾购买 FLO.W Notion 模板的用户）：只读拉取 FLO.W Notion 核心数据迁进 Obsidian
 
-用 Codex、Claude Code 这类能读写本地文件的工具时，先用它打开 FLO.W 笔记库所在的文件夹；用 Obsidian 里的 AI 插件时，例如 Claudian，直接在插件的对话框里发这句话。
+需要进一步了解笔记库自带规则的用法或按习惯微调，见 [库内 10 个 Skill](https://21obsidian.com/docs/ai-vault-skills)。
 
-## 直接说要做什么 {#ask}
+## 使用前必守的三条底线 {#safety-rules}
 
-不需要记住 Skill 的名字，像平时一样说出想做的事，例如：
+让任何 AI 工具协助整理或改写笔记前，务必守住下面三条底线（大批量改动前先 [备份笔记库](https://21obsidian.com/docs/vault-backup)，日常也建议克制写入，只保留经个人思考筛选后的要点）：
 
-- 「把今天的速记整理一下，需要做的建成任务」
-- 「帮我把这门课的学习计划规划成项目，拆出要做的任务」
-- 「这篇剪藏讲了什么？整理成一篇 Ref 笔记」
-- 「回顾这周完成了哪些任务，帮我写周复盘」
+（配图说明：安全底线 01：大改前先备份，改文件前先看清单）
 
-让 AI 动手修改之前，可以先请它说明准备改哪些文件，你确认后再执行。
+（配图说明：安全底线 02：让 AI 改笔记时，保持 Obsidian 打开）
 
-## 修改 AI 规则 {#customize}
+（配图说明：绝对红线 03：严禁让 AI 读取或修改插件代码目录）
 
-不管用 Codex、Claude Code 还是其他能读本地文件的 AI，开始对话时都先让它阅读 `工具/插件/AI/AGENTS.md`。
+## 常见疑问 {#faq}
 
-AGENTS.md 和 `skills` 文件夹里的 Skill 都可以按自己的习惯修改，FLO.W Core 不会覆盖它们。改之前先把要改的文件复制一份备份，改坏了可以换回来。
+> [!question]- 用本地 AI 助手一定要花钱买海外账号吗
+> 不需要。国内用户可以直接安装腾讯云 WorkBuddy 桌面端，扫码登录即可使用，每天在左下角「Buddy加油站」领免费额度就能用内置 `DeepSeek-V4.1-Flash` 等模型，不强制购买海外订阅。
 
-同一文件夹里的 `flow-core-create-contract.json` 不要手动修改。它记录标题时间前缀等设置，你在设置中心改了设置后，Core 会自动重写它。
+> [!question]- 升级 FLO.W 使用助手会丢掉记住的笔记库路径吗
+> 不会。助手记住的本机笔记库路径独立保存在用户目录 `~/.flow-help/local-state.json`（技能文件夹之外），无论通过 WorkBuddy 技能市场、百度网盘还是 GitHub 升级，都不会覆盖已有设置。
 
-不想改动原文件，也可以另写一份自己的说明，在开头让 AI 先读 AGENTS.md，后面写上你的补充要求，比如「回复用英文」「新建任务时默认关联领域『工作』」。开始对话时，让 AI 读你这份说明。
-
-## 注意事项 {#notes}
-
-- 让 AI 修改笔记库时，保持 Obsidian 开着。这样 AI 改了属性，FLO.W Core 能照常把文件移到对应的文件夹
-- 大批量修改前，先把整个笔记库文件夹复制一份[备份](https://21obsidian.com/docs/vault-backup)
+> [!question]- 遇到插件暂不支持的功能或异常怎么反馈
+> 在对话里直接说明想补什么功能或遇到了哪类报错，助手会整理好问题摘要，并按你手头是否有 GitHub 账号给出对应的提交入口（[GitHub Issues](https://github.com/eryidebiji/flow-core-issues) 或免登录 [飞书反馈表单](https://h9ttbgjzk5.feishu.cn/share/base/shrcnx9sXobgFGGfV3eGS4iztFg)）。
